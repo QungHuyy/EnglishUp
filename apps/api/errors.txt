@@ -1,0 +1,74 @@
+src/modules/admin/course/course.service.ts(17,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/course/course.service.ts(35,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/course/course.service.ts(43,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/course/course.service.ts(51,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/lesson/lesson.controller.ts(9,53): error TS2345: Argument of type '{ courseId: string; type: LessonType; status: LessonStatus; title: string; moduleId: string; orderIndex?: number | undefined; blocks?: { type: BlockType; ... 5 more ...; mediaRefs?: string[] | undefined; }[] | undefined; completionPolicy?: { ...; } | undefined; aiConfig?: { ...; } | undefined; }' is not assignable to parameter of type 'Partial<ILesson>'.
+  Types of property 'moduleId' are incompatible.
+    Type 'string' is not assignable to type 'ObjectId'.
+src/modules/admin/lesson/lesson.service.ts(11,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/lesson/lesson.service.ts(40,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/lesson/lesson.service.ts(48,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/lesson/lesson.service.ts(65,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/media/media.controller.ts(10,26): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/module/module.controller.ts(9,53): error TS2345: Argument of type '{ courseId: string; status: CourseStatus; title: string; description?: string | undefined; orderIndex?: number | undefined; }' is not assignable to parameter of type 'Partial<IModule>'.
+  Types of property 'courseId' are incompatible.
+    Type 'string' is not assignable to type 'ObjectId'.
+src/modules/admin/module/module.service.ts(10,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/module/module.service.ts(34,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/admin/module/module.service.ts(42,24): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+src/modules/user/ai/ai.routes.ts(2,34): error TS2306: File 'C:/Users/HuhuHaha/Documents/Englishup/apps/api/src/modules/user/ai/ai.controller.ts' is not a module.
+src/modules/user/lesson/lesson.controller.ts(2,35): error TS2306: File 'C:/Users/HuhuHaha/Documents/Englishup/apps/api/src/modules/user/lesson/lesson.service.ts' is not a module.
+src/scripts/check-logic.ts(20,18): error TS18047: 'p' is possibly 'null'.
+src/scripts/check-logic.ts(20,20): error TS2339: Property 'userId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(23,44): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(34,54): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(34,89): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(38,11): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(38,46): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(39,11): error TS2339: Property 'status' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(45,24): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(45,59): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(46,36): error TS2339: Property 'lastAccessedAt' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(46,99): error TS2339: Property 'lastAccessedAt' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(48,40): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/check-logic.ts(49,75): error TS2339: Property 'lessonId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(24,46): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(26,75): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(27,42): error TS2339: Property 'title' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(27,67): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(35,14): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(36,46): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(38,77): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(39,55): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(41,21): error TS2339: Property 'lessonId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(42,49): error TS2339: Property 'lessonId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(44,80): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data.ts(45,58): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(22,16): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(23,49): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(24,23): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(24,54): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(25,80): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(26,60): error TS2339: Property 'title' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(33,45): error TS2339: Property 'lessonId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(34,27): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(34,53): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(35,78): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/fix-data2.ts(36,70): error TS2339: Property 'title' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(26,20): error TS2339: Property 'userId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(45,44): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(58,60): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(58,86): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(60,34): error TS2339: Property 'moduleId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(60,58): error TS18046: 'm._id' is of type 'unknown'.
+src/scripts/reproduce-bug.ts(63,31): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(66,29): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(68,59): error TS2339: Property 'status' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/reproduce-bug.ts(69,31): error TS2339: Property 'courseId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/test-enrollment.ts(4,35): error TS2307: Cannot find module './modules/user/course/course.service' or its corresponding type declarations.
+src/scripts/test-enrollment.ts(20,26): error TS2339: Property 'userId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/test-enrollment.ts(25,46): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/scripts/test-request.ts(19,44): error TS2339: Property 'userId' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/test-request.ts(25,14): error TS18047: 'user' is possibly 'null'.
+src/scripts/test-request.ts(25,19): error TS2339: Property 'email' does not exist on type 'FlattenMaps<{}> & Required<{ _id: unknown; }> & { __v: number; }'.
+src/scripts/test-request.ts(30,17): error TS18046: 'data' is of type 'unknown'.

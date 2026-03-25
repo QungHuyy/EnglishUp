@@ -1,0 +1,97 @@
+# EnglishUp - Nền Tảng Học Tiếng Anh (PWA + Web)
+
+## Tổng quan
+Build nền tảng học tiếng Anh theo spec BRD/SRS/FRS. Stack: Monorepo TypeScript, Backend Express + MongoDB, Frontend React (Vite) PWA cho cả User Portal và Admin Portal.
+
+---
+
+## Phase 1: Foundation & Auth
+- [x] Khởi tạo monorepo structure (apps/api, apps/web, packages/shared-types)
+- [x] Setup Backend Express + TypeScript + MongoDB (Mongoose)
+- [x] Database schema & indexes cho `users` collection
+- [x] Auth APIs: Register, Login, Refresh Token, Logout, Change Password, Get Me
+- [x] JWT access + refresh token, bcrypt password hashing
+- [x] RBAC middleware (Admin/User)
+- [x] API response envelope chuẩn
+- [x] Error handling & validation (Zod)
+- [x] Setup Frontend React + Vite + TypeScript
+- [x] PWA config (manifest, service worker)
+- [x] Auth UI: Login, Register pages
+- [x] Auth state management & token handling
+
+## Phase 2: Admin CMS - Course/Module/Lesson Management
+- [x] DB schema: `courses`, `modules`, `lessons`, `media_assets` collections
+- [x] Admin APIs: CRUD Course, Module, Lesson, Media Upload
+- [x] Admin APIs: Publish/Unpublish, Reorder
+- [x] Admin UI: Dashboard, Course Management
+- [x] Admin UI: Module Management, Lesson Editor (block-based)
+- [x] Admin UI: Media Library & Upload
+- [x] Seed data cho demo/testing
+
+## Phase 3: User Learning Experience
+- [x] User APIs: Course Catalog, Course Detail, Start/Continue Course
+- [x] User APIs: Lesson Payload, Lesson Events, Progress Update
+- [x] Progress Engine: Completion Policy evaluation
+- [x] User UI: Course Catalog & Course Detail pages
+- [x] User UI: Dynamic Lesson Player (block renderer)
+- [x] User UI: Progress Dashboard & Continue Learning
+- [x] Resume learning (video time, last block)
+
+## Phase 4: Interactive Learning (Quiz & Assessment)
+- [x] CMS: Create Quiz, Flashcard, Fill Blank blocks
+- [x] Interactive APIs (Evaluate block, completion engine logic)
+- [x] Interactive Player UI (Flip card, Check answer, Fill text)
+- [x] Auto-pass logic / Completion policy integration
+
+## Phase 5: AI Tutor Chatbot
+- [x] AI Gateway Integration (Gemini API)
+- [x] DB schema: `ai_chat_sessions` collection
+- [x] AI Chat APIs: Manage Sessions, Message History
+- [x] AI Chat UI (Floating Chat Panel, Suggested Prompts, Realtime typist)
+- [x] Context-aware prompting (Current block focused context)
+
+## Phase 6: AI Speaking Room
+- [x] DB schema: stateless in `interactiveStates`
+- [x] Speaking APIs: Create Session, Send Turn, Finalize (`/speaking/roleplay/...`)
+- [x] Web Speech API (STT/TTS adapter)
+- [x] Speaking Room UI (`SpeakingRoleplayRenderer` and `SpeakingPronunciationRenderer`)
+- [x] Final feedback report UI
+
+## Phase 7: Writing Feedback & Reports
+- [ ] DB schema: `writing_submissions` collection
+- [ ] Writing APIs: Submit, Get Feedback
+- [ ] Writing UI: Submission & Feedback view
+- [ ] Admin Reports: Progress by User, by Course
+- [ ] Admin UI: User Management, Reports Dashboard
+- [ ] Audit logs collection & basic logging
+
+## Phase 8: Gamification & User Engagement (Retention)
+- [x] Module Progression Logic (Tuỳ chọn Học Tự do / Học Tuần tự)
+- [x] Cơ chế theo dõi Điểm thưởng (EXP/Coins) và Chuỗi ngày học (Streaks)
+- [x] Bảng xếp hạng (Leaderboard) TOP 10 người có EXP cao nhất
+- [x] Nhiệm vụ hằng ngày (Daily Quests) & Nhận hộp quà Mystery Box
+- [x] Cửa hàng In-app (Store) để mua và Unlock các kịch bản Roleplay
+- [x] Redesign Giao diện bài học thành Bản đồ Hành trình (Zig-zag Map)
+
+## Phase 9: Social & Community Features
+- [ ] Khu vực Thảo luận (Discussion Board) dưới mỗi bài học
+- [ ] User Profile (Avatar, progress share, Public profile)
+- [ ] Hệ thống Kết bạn & Thách đấu (Friend system & Group Challenges)
+
+## Phase 10: Analytics & Reporting (Admin Insights)
+- [ ] Báo cáo Dashboard nâng cao (MAU/DAU, New Users)
+- [ ] Thống kê phân tích tỷ lệ bỏ dở bài học (Course drop-off rate)
+- [ ] AI insights tự động phân tích và nhắc nhở học viên qua lịch sử trả lời sai
+
+## Phase 11: Thương mại hoá (Monetization & Subscriptions)
+- [ ] Phân quyền tài khoản Freemium / Premium
+- [ ] Tích hợp Cổng thanh toán (Stripe / VNPay / MoMo)
+- [ ] Hệ thống Promo Codes & Affiliates
+
+## Phase 12: Polish & Deploy
+- [ ] Offline cache strategy (Service Worker + IndexedDB)
+- [ ] Deploy backend to Render/Railway
+- [ ] Deploy MongoDB Atlas
+- [ ] Deploy frontend (Vercel/Netlify)
+- [ ] PWA testing trên các thiết bị Mobile (iOS Safari/Android Chrome)
+- [ ] Final testing & bug fixing
