@@ -17,8 +17,8 @@ Dưới đây là các test case kịch bản bao phủ toàn bộ các tính n�
   - **Kết quả/Ghi chú: ĐẠT**
 - [x] **TC 1.2.2:** **[Actor: User/Admin]** F5 (Tải lại trang) Dashboard khi đang đăng nhập. Phiên đăng nhập (Session) vẫn được giữ nguyên.
   - **Kết quả/Ghi chú: ĐẠT**
-- [ ] **TC 1.2.3 (Logout & Navigation):** **[Actor: User/Admin]** Ở Header góc phải, click vào nút biểu tượng "Logout". Trang chủ bấm vào Logo "EnglishUp" bên trái thì sẽ quay lại trang Dashboard nội bộ.
-  - **Kết quả/Ghi chú:** Đã chèn Link vào thẻ Logo trên Header để bấm được. Mời test!
+- [x] **TC 1.2.3 (Logout & Navigation):** **[Actor: User/Admin]** Ở Header góc phải, click vào nút biểu tượng "Logout". Trang chủ bấm vào Logo "EnglishUp" bên trái thì sẽ quay lại trang Dashboard nội bộ.
+  - **Kết quả/Ghi chú: ĐẠT**
 
 
 ## Phase 2: Admin CMS - Quản trị Nội dung
@@ -27,7 +27,7 @@ Dưới đây là các test case kịch bản bao phủ toàn bộ các tính n�
 - [ ] **TC 2.1.1 (Admin Login):** **[Actor: Admin]** Đăng nhập bằng tài khoản `admin@englishup.com` / `admin123`. Đăng nhập xong hệ thống TỰ ĐỘNG CHUYỂN HƯỚNG tới trang `/admin` (Admin Portal). 
   - **Kết quả/Ghi chú:** ĐẠT
 - [ ] **TC 2.1.2:** **[Actor: Admin]** Khi tài khoản Admin lỡ ra ngoài màn hình của User thường, trên Header có xuất hiện nút "Admin Portal" màu tím (Kế bên tên người dùng) để bấm vào là quay lại trang quản trị.
-  - **Kết quả/Ghi chú:** ĐẠT
+  - **Kết quả/Ghi chú:** ĐẠT                                                                                                                                               
 
 ### 2.2. Course Management (Quản lý Khoá học) - Metadata
 - [ ] **TC 2.2.1:** **[Actor: Admin]** Ở trang "Courses" (`/admin/courses`), bấm nút `New Course`. Hệ thống chuyển sang form tạo, điền thông tin cơ bản rồi bấm "Save Course". Khóa học xuất hiện trên danh sách. 
